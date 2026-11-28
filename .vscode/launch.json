@@ -1,0 +1,18 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "C/C++: clang++ build and debug folder",
+			"type": "cppdbg",
+			"request": "launch",
+			"program": "${workspaceFolder}/program",
+			"args": [],
+			"stopAtEntry": false,
+			"cwd": "${workspaceFolder}",
+			"environment": [],
+			"externalConsole": false,
+			"MIMode": "lldb",
+			"preLaunchTask": "C/C++: clang++ build folder"
+		}
+	]
+}
