@@ -8,9 +8,10 @@
 			"args": [
 				"-fcolor-diagnostics",
 				"-fansi-escape-codes",
-				"-std=c++20",
+				"-std=c++23",
 				"-g",
 				"${workspaceFolder}/*.cpp",
+				"-Wno-writable-strings",
 				"-o",
 				"${workspaceFolder}/program"
 			],

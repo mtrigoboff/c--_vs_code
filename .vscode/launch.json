@@ -6,7 +6,7 @@
 			"type": "cppdbg",
 			"request": "launch",
 			"program": "${workspaceFolder}/program",
-			"args": ["q"],
+			"args": ["${input:userArgs}"],
 			"stopAtEntry": false,
 			"cwd": "${workspaceFolder}",
 			"environment": [],
@@ -14,5 +14,12 @@
 			"MIMode": "lldb",
 			"preLaunchTask": "C/C++: clang++ build folder"
 		}
-	]
+	],
+	"inputs": [
+		{
+			"id": "userArgs",
+			"type": "promptString",
+			"description": "enter app args",
+			"default": ""
+		}
 }
